@@ -4,8 +4,9 @@
 1. 레포지토리를 Fork 합니다
 2. 작업할 내용을 커밋합니다
 3. PR을 생성합니다
+   - PR 제목은 `[N주차] 챕터명 - 이름`으로 통일합니다
    - PR 템플릿이 자동으로 적용됩니다
-   - 템플릿이 보이지 않는다면 [PR 템플릿](https://github.com/bookbookbook-fe/core-javascript/.github/pull_request_template.md)을 참고해주세요
+   - 템플릿이 보이지 않는다면 [PR 템플릿](https://github.com/bookbookbook-fe/core-javascript/blob/main/.github/PULL_REQUEST_TEMPLATE.md)을 참고해주세요
 
 ## Commit Convention
 ```
